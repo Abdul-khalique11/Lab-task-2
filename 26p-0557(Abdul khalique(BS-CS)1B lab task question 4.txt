@@ -1,0 +1,39 @@
+#include<stdio.h>
+int main(){
+
+int marks, number_of_students;
+int passed=0, failed=0;
+int highest=0, total=0;
+float average;
+
+
+printf("Enter the number of students");
+scanf("%d", &number_of_students);
+
+for(int i=1; i<= number_of_students; i++)
+{
+printf("Marks of students %d", i);
+scanf("%d", &marks);
+
+total += marks;
+if(marks >=50){
+ passed++;
+}
+else{
+
+  failed++;
+}
+
+if(i==1 || marks > number_of_students)
+  highest= marks;
+}
+
+average= (float)total/number of students;
+
+printf("Passed=%d\n", passed);
+prinf("failed= %d\n", failed);
+printf("highest=%d\n, highest);
+printf("average=%d\n, average);
+
+return 0;
+} 

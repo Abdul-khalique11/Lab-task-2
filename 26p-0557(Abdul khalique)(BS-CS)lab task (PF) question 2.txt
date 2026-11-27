@@ -1,0 +1,27 @@
+#include<stdio.h>
+int main(){
+
+int laptop_price,saving_price,monthly_price;
+int months=0;
+
+printf("Enter laptop price");
+scanf("%d", &laptop_price);
+
+printf("Enter saving price");
+scanf("%d", &saving_price);
+
+printf("Enter monthly price");
+scanf("%d", &monthly_price);
+
+while(saving_price < laptop_price)
+{
+
+saving_price = saving_price + monthly_price;
+     months++;
+
+printf("months %d saving price = %d\n", months, saving_price);
+}
+
+printf("Sara can buy the leptop after %d months", months);
+return 0;
+}

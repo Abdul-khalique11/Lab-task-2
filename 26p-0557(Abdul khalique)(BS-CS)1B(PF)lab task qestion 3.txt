@@ -1,0 +1,38 @@
+#include<stdio.h>
+int main(){
+
+int pin;
+int attempts=0;
+int correct pin==4321;
+
+do
+{
+printf("Enter your pin");
+scanf("%d", &pin);
+   attempts++;
+
+
+if(pin==4321)
+{
+
+printf("Access granted");
+   break;
+}
+
+else if(attempts < 3)
+}
+
+printf(wrong pin %d attempts, 3-attempts);
+}
+
+else {
+
+printf("Card blocked please conact your bank");
+
+}
+}
+}
+
+while(pin != corectpin && attempts <3);
+return 0;
+}
